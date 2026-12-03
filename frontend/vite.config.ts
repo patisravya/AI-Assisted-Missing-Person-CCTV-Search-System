@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import path from 'path';
 
 export default defineConfig({
-  base: '/missing/',
+  base: process.env.VITE_BASE_PATH || '/AI-Assisted-Missing-Person-CCTV-Search-System/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
